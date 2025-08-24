@@ -1,0 +1,147 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f1f1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    min-height: 100vh;
+    padding-top: 50px;
+}
+
+.logo {
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #5c7cfa;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+.search-container, .document-generator {
+    width: 100%;
+    max-width: 700px;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.document-generator {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.document-generator h2 {
+    margin-top: 0;
+    font-size: 24px;
+    color: #333;
+}
+
+.document-generator p {
+    font-size: 16px;
+    color: #666;
+}
+
+.generate-button {
+    background-color: #1a0dab;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.generate-button:hover {
+    background-color: #11086e;
+}
+
+.search-box {
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 5px 15px;
+    margin-bottom: 10px;
+}
+
+.search-input {
+    flex-grow: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-icon {
+    font-size: 20px;
+    color: #888;
+}
+
+.results-info {
+    font-size: 14px;
+    color: #666;
+    margin: 0 0 20px 0;
+}
+
+.result-item {
+    border-top: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.result-item:first-child {
+    border-top: none;
+}
+
+.result-title {
+    font-size: 20px;
+    color: #1a0dab;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.result-url {
+    display: block;
+    font-size: 14px;
+    color: #006621;
+    margin-top: 5px;
+}
+
+.result-snippet {
+    font-size: 14px;
+    line-height: 1.4;
+    color: #545454;
+    margin-top: 5px;
+}
+
+.pagination {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.page-number {
+    display: inline-block;
+    padding: 5px 10px;
+    margin: 0 2px;
+    color: #1a0dab;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.page-number.current-page {
+    background-color: #1a0dab;
+    color: white;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.pagination span {
+    color: #666;
+}
